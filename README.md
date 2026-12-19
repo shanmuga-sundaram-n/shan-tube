@@ -164,3 +164,15 @@ data/      SQLite database (created at first run, gitignored)
 ## Security
 
 There is no login: this is a single-user app. The server binds to `127.0.0.1` by default. Do not expose it publicly as is, because anyone who reaches it can spend your API quota. If you host it, put it behind a reverse proxy with authentication, or add auth in `requireAuth` in `backend/src/app.js`.
+
+## License
+
+The shan-tube source code is released under the [MIT License](LICENSE).
+
+The license covers this project's code only. It does not cover YouTube content, branding or APIs. By running shan-tube you agree to follow YouTube's terms yourself:
+
+- [YouTube Terms of Service](https://www.youtube.com/t/terms)
+- [YouTube API Services Terms of Service](https://developers.google.com/youtube/terms/api-services-terms-of-service) and [Developer Policies](https://developers.google.com/youtube/terms/developer-policies)
+- [Google Privacy Policy](https://policies.google.com/privacy)
+
+In line with those terms, shan-tube plays videos only through the official embedded player, does not download or store video or audio, does not hide or alter ads, and uses your own API key. Videos, thumbnails, titles and channel names belong to their creators and YouTube. YouTube is a trademark of Google LLC, and this project is not affiliated with or endorsed by YouTube or Google.
